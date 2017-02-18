@@ -34,6 +34,9 @@ Create an new empty directory
 ## Step 2: 
 Download the docker-compose file from this location
 
+[Docker compose yml](https://github.com/spkash-co-in/microservices-primer/blob/master/docker-compose.yml)
+
+Type the following command
 `docker-compose up`
 
 That's all. Give docker a few minutes to download the required images from dockerhub and to spin up the setup. If you wish to watch for the containers started by docker use the following command. 
