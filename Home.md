@@ -59,25 +59,28 @@ You should see three services registered registered with Eureka
 * Product Service
 * Pricing Service
 
+![Microservices Architecture](https://github.com/spkash-co-in/microservices-primer/blob/master/eureka-snapshot.JPG)
+
+## Step 4
 Now we are ready to test the gateway. Use a REST client like Postman or cURL, I use RESTClient.
 
-Query the gateway for Products (Route : Gateway Service -> Product Service)
+### Query the gateway for Products (Route : Gateway Service -> Product Service)
 ![Query Products](https://github.com/spkash-co-in/microservices-primer/blob/master/query-products.JPG)
 A list of available products are returned
 ![Query Products](https://github.com/spkash-co-in/microservices-primer/blob/master/result-products.JPG)
 
-Query the gateway for price of a product (Route : Gateway Service -> Pricing Service)
+### Query the gateway for price of a product (Route : Gateway Service -> Pricing Service)
 ![Query Price](https://github.com/spkash-co-in/microservices-primer/blob/master/query-prices.JPG)
 The price of the product is returned
 ![Query Price](https://github.com/spkash-co-in/microservices-primer/blob/master/result-prices.JPG)
 
 
-Query the gateway for prices through products (Route : Gateway Service -> Product Service -> Pricing Service)
+### Query the gateway for prices through products (Route : Gateway Service -> Product Service -> Pricing Service)
 ![Query Products with Prices](https://github.com/spkash-co-in/microservices-primer/blob/master/query-products-prices.JPG)
 Now with this request you can see the Products service has communicated with the Prices service and returned a combined list which has both the products and prices.
 ![Query Products with Prices](https://github.com/spkash-co-in/microservices-primer/blob/master/result-products-prices.JPG)
 
-## Step 4
+## Step 5
 
 Finally bring down the setup with this command. (Note: If you are working on a non-windows machine make the required script with the contents of docker-purge.bat)
 
