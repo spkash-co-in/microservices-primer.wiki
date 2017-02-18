@@ -37,7 +37,9 @@ Download the docker-compose file from this location
 
 `https://github.com/spkash-co-in/microservices-primer/blob/master/docker-compose.yml`
 
-Type the following command
+The docker compose file wires up the whole setup.
+You can fire it up with the following command.
+
 `docker-compose up`
 
 That's all. Give docker a few minutes to download the required images from dockerhub and to spin up the setup. If you wish to watch for the containers started by docker use the following command. 
