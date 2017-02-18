@@ -95,7 +95,11 @@ Now with this request you can see the Products service has communicated with the
 
 ## Step 5
 
+
 Finally bring down the setup with this command. (Note: If you are working on a non-windows machine make the required script with the contents of docker-purge.bat)
+Download the cleanup script from this location
+
+'https://github.com/spkash-co-in/microservices-primer/blob/master/docker-purge.bat'
 
 `docker-purge`
 
