@@ -32,6 +32,7 @@ The following container names are used for this demo. If you have containers wit
 ## Step 1: 
 Create an new empty directory 
 ## Step 2: 
+You can run the demo with just the docker-compose.yml file. 
 Download the docker-compose file from this location
 
 `https://github.com/spkash-co-in/microservices-primer/blob/master/docker-compose.yml`
