@@ -34,7 +34,7 @@ Create an new empty directory
 ## Step 2: 
 Download the docker-compose file from this location
 
-[Docker compose yml](https://github.com/spkash-co-in/microservices-primer/blob/master/docker-compose.yml)
+`https://github.com/spkash-co-in/microservices-primer/blob/master/docker-compose.yml`
 
 Type the following command
 `docker-compose up`
