@@ -8,6 +8,8 @@ This is a demonstration of an application built with multiple collaborating micr
 * Service Discovery/Registry - Eureka
 * Java Microservices with Spring Boot
 
+![Microservices Architecture](https://github.com/spkash-co-in/microservices-primer/blob/master/microservices-arch.JPG)
+
 # Running the Demo
 Docker containers are used to package the whole environment.
 Each service runs in a docker container.
@@ -54,12 +56,14 @@ Point your browser to look up the microservices registered with Eureka
 
 `http://localhost:9000/`
 
+![Microservices Architecture](https://github.com/spkash-co-in/microservices-primer/blob/master/eureka-snapshot.JPG)
+
 You should see three services registered registered with Eureka
 * Gateway Service
 * Product Service
 * Pricing Service
 
-![Microservices Architecture](https://github.com/spkash-co-in/microservices-primer/blob/master/eureka-snapshot.JPG)
+
 
 ## Step 4
 Now we are ready to test the gateway. Use a REST client like Postman or cURL, I use RESTClient.
