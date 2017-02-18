@@ -8,7 +8,7 @@ This is a demonstration of an application built with multiple collaborating micr
 * Service Discovery/Registry - Eureka
 * Java Microservices with Spring Boot
 
-![Microservices Architecture](https://github.com/spkash-co-in/microservices-primer/blob/master/microservices-arch.JPG)
+![Microservices Architecture](https://github.com/spkash-co-in/microservices-primer/blob/master/microservices-arch.jpg)
 
 # Running the Demo
 Docker containers are used to package the whole environment.
